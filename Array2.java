@@ -15,6 +15,7 @@ class Array2{
         System.out.println("Enter Size Of Input Array : ");
         int n = sc.nextInt();
 
+        System.out.println("Enter "+n+"Elements");
         int[] num = new int[n];
         for(int i=0; i<n; i++){
             num[i] = sc.nextInt();
